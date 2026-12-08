@@ -1,7 +1,6 @@
 # About Me:
 CS student at BITS Pilani<br>Built RL environments for Open AI, xAI, Meta, Google Deepmind<br>Building world models for robotics<br>
 
-
 ## Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/asmit-banik/) 
 
